@@ -136,7 +136,7 @@ func main() {
 	if err := srv.Shutdown(shutdownCtx); err != nil {
 		log.Printf("Server shutdown error: %v", err)
 	}
-	log.Println("Server stopped.")
+	log.Println("Server stoppeded.")
 }
 
 func writeJSON(w http.ResponseWriter, status int, v any) {
